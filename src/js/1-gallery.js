@@ -1,5 +1,5 @@
-import GLightbox from "glightbox";
-import "glightbox/dist/css/glightbox.min.css";
+import SimpleLightbox from "simplelightbox";
+import "simplelightbox/dist/simple-lightbox.min.css";
 
 const images = [
   {
@@ -67,7 +67,7 @@ const markup = images
 
 gallery.insertAdjacentHTML('beforeend', markup);
 
-const lightbox = GLightbox({
-  selector: '.gallery-link',
-  loop: true,
+const lightbox = new SimpleLightbox('.gallery a', {
+  captionsData: 'alt',
+  captionDelay: 250,
 });
